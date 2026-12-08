@@ -40,7 +40,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build APK
+      - name: khanhprovip APK
         run: gradle --no-daemon -p source/khanhprovip-android :app:assembleDebug
 
       - name: Upload APK
